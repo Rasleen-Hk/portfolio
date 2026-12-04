@@ -2,7 +2,7 @@
 
 A modern, responsive personal portfolio website designed to showcase my projects, technical skills, and academic/professional background. Built with clean code and a focus on user experience.
 
-🔗 **Live Demo:** [Insert your Netlify/Vercel link here]
+🔗 **Live Demo:** https://rasleen-hk.github.io/portfolio/
 
 ---
 
