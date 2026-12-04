@@ -19,7 +19,7 @@ A modern, responsive personal portfolio website designed to showcase my projects
 
 ## 🛠️ Built With
 
-* **Frontend:** HTML5, CSS3, JavaScript *(Update with React, Bootstrap, or Tailwind if used)*
+* **Frontend:** HTML5, CSS3, JavaScript and Tailwinld*
 * **Version Control:** Git & GitHub
 * **Deployment:** Netlify / GitHub Pages *(Keep the one you used)*
 
